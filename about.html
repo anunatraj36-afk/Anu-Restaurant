@@ -3,42 +3,44 @@
 <head>
 <title>About Us - Anu Restaurant</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Georgia',serif}
-body{background:#FAF8F5;color:#333}
-nav{background:white;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee}
-nav a{color:#333;text-decoration:none;margin-left:25px;font-family:Arial,sans-serif;font-size:14px;letter-spacing:1px}
-.logo{font-family:Arial,sans-serif;font-weight:900;font-size:20px;letter-spacing:2px}
-.logo span{color:#A52A2A}
-.hero{text-align:center;padding:80px 20px 40px}
-.hero h1{font-size:42px;font-weight:400;letter-spacing:1px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#FFF8EC;color:#333}
+nav{background:#000;padding:18px 40px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+nav a{color:white;text-decoration:none;margin-left:25px;font-size:16px;font-weight:bold}
+nav a:hover{color:#FF5722}
+.logo{font-weight:900;font-size:22px;letter-spacing:1px;color:#FF5722}
+.hero{text-align:center;padding:70px 20px 40px}
+.hero h1{font-size:42px;font-weight:900;color:#222}
 .hero p{color:#888;margin-top:12px;font-size:17px;font-style:italic}
-.line{width:60px;height:2px;background:#A52A2A;margin:20px auto}
+.line{width:60px;height:4px;background:#FF5722;margin:20px auto;border-radius:10px}
 .box{max-width:800px;margin:0 auto;padding:0 20px 60px}
-.card{background:white;padding:40px;border-radius:8px;margin-bottom:25px;border:1px solid #eee}
-.card h2{font-size:22px;font-weight:400;margin-bottom:15px;color:#A52A2A}
-.card p{line-height:1.9;color:#666;font-size:16px;font-family:Arial,sans-serif}
-.stats{display:flex;justify-content:space-between;text-align:center;margin:30px 0}
+.card{background:white;padding:35px;border-radius:18px;margin-bottom:22px;box-shadow:0 5px 20px rgba(0,0,0,0.06)}
+.card h2{font-size:22px;margin-bottom:15px;color:#FF5722}
+.card p{line-height:1.9;color:#555;font-size:16px}
+.stats{display:flex;justify-content:space-between;text-align:center;margin:25px 0;background:white;padding:25px 10px;border-radius:18px;box-shadow:0 5px 20px rgba(0,0,0,0.06)}
 .stats div{flex:1}
-.stats h3{font-size:32px;font-weight:400;color:#A52A2A}
-.stats p{font-size:13px;letter-spacing:1px;color:#999;font-family:Arial,sans-serif;margin-top:5px}
-.values{list-style:none;font-family:Arial,sans-serif}
-.values li{padding:12px 0;border-bottom:1px solid #f0f0f0;color:#555}
+.stats h3{font-size:30px;color:#FF5722}
+.stats p{font-size:12px;letter-spacing:1px;color:#999;margin-top:5px;font-weight:bold}
+.values{list-style:none}
+.values li{padding:13px 0;border-bottom:1px solid #f0f0f0;color:#555}
+.values li:last-child{border-bottom:none}
 .values li b{color:#333}
-.btn{display:inline-block;background:#A52A2A;color:white;padding:14px 35px;text-decoration:none;font-family:Arial,sans-serif;font-size:14px;letter-spacing:1px;border-radius:30px;margin-top:20px}
+.btn{display:inline-block;background:#FF5722;color:white;padding:14px 35px;text-decoration:none;font-size:15px;font-weight:bold;border-radius:30px;margin-top:20px}
+.btn:hover{background:#E64A19}
 .center{text-align:center}
-footer{text-align:center;padding:25px;color:#aaa;font-size:13px;font-family:Arial,sans-serif;border-top:1px solid #eee}
-@media(max-width:600px){.hero h1{font-size:30px}.stats{flex-direction:column;gap:20px}}
+footer{text-align:center;padding:25px;color:#999;font-size:13px;background:white;border-top:1px solid #eee}
+@media(max-width:600px){.hero h1{font-size:30px}.stats{flex-direction:column;gap:20px}nav{padding:15px 20px}nav a{margin-left:12px;font-size:14px}.logo{font-size:18px}}
 </style>
 </head>
 <body>
 
 <nav>
-<div class="logo">ANU <span>RESTAURANT</span></div>
+<div class="logo">🍽️ ANU RESTAURANT</div>
 <div>
-<a href="index.html">HOME</a>
-<a href="menu.html">MENU</a>
-<a href="about.html">ABOUT</a>
-<a href="contact.html">CONTACT</a>
+<a href="index.html">Home</a>
+<a href="menu.html">Menu</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
 </div>
 </nav>
 
@@ -57,31 +59,29 @@ footer{text-align:center;padding:25px;color:#aaa;font-size:13px;font-family:Aria
 </div>
 
 <div class="stats">
-<div><h3>15+</h3><p>YEARS OF SERVICE</p></div>
-<div><h3>50K+</h3><p>HAPPY CUSTOMERS</p></div>
-<div><h3>4.9</h3><p>GOOGLE RATING</p></div>
+<div><h3>2010</h3><p>STARTED IN</p></div>
+<div><h3>Thillai Nagar</h3><p>OUR PLACE</p></div>
+<div><h3>Seeraga Samba</h3><p>OUR SPECIAL</p></div>
 </div>
 
 <div class="card">
-<h2>What Makes Us Special</h2>
+<h2>Our Values</h2>
 <ul class="values">
-<li><b>Fresh Ingredients -</b> Vegetables and meat bought fresh every morning.</li>
-<li><b>Homemade Masala -</b> All masalas are ground in our own kitchen.</li>
-<li><b>Seeraga Samba Rice -</b> We use only premium quality rice for our biryani.</li>
-<li><b>Clean Kitchen -</b> Hygiene is our first priority.</li>
-<li><b>Fair Price -</b> Good food should be affordable for everyone.</li>
+<li><b>Fresh Ingredients</b> - We use fresh ingredients every day</li>
+<li><b>Honest Cooking</b> - No fancy presentation, only honest cooking</li>
+<li><b>Love</b> - We serve every day with love</li>
 </ul>
 </div>
 
-<div class="card center">
-<h2>Visit Us</h2>
-<p>Come, sit with your family and enjoy a hot plate of biryani.</p>
-<p style="margin-top:8px">Thillai Nagar, Trichy, Tamil Nadu</p>
-<a class="btn" href="/menu/">VIEW MENU</a>
+<div class="center">
+<a href="menu.html" class="btn">View Our Menu →</a>
 </div>
 
 </div>
 
-<footer>© 2026 Anu Restaurant, Trichy. All Rights Reserved.</footer>
+<footer>
+<p>© 2026 Anu Restaurant | Thillai Nagar, Trichy | Made with ❤️</p>
+</footer>
+
 </body>
 </html>
